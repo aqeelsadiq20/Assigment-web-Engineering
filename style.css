@@ -1,0 +1,237 @@
+*{box-sizing: border-box}
+html,body{height:100%}
+body{
+  margin:0;
+
+  background-color: white;
+}
+header{
+    background:linear-gradient(180deg, rgba(201, 229, 245, 0.9), rgba(255,255,255,0.7));
+    padding: 10px 10px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    gap: 1rem;
+    position:sticky;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    
+    border-bottom:1px solid rgba(0,0,0,0.05);
+    padding:0.75rem 1rem;
+    top: 0;
+
+}
+#first_head{
+    padding: 0px;
+    margin: 0px;
+
+}
+.main_nav ul{
+    list-style: none;
+    display: flex;
+    margin: 0px;
+    padding: 0px;
+    gap: 1rem;
+}
+
+.main_nav a{
+    text-decoration: none;
+    color: black;
+    padding: 0.5 rem;
+    align-items: end;
+
+}
+.brand a{
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+#home{
+    height: auto;
+    width: auto;
+    background:var(--bg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+#container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  
+}
+#container h2{
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color:black;
+}
+.card{
+  background-color: white;
+  width: 270px;
+  height: 362px;
+  margin: 10px;
+  border-radius: 15px;
+  align-content: center;
+  
+}
+.card h3{
+  text-align: center;
+  margin: 0;
+  padding: 0px;
+  color:black;
+}
+.card:hover{
+  background-color:gainsboro;
+  color: navy;
+  transition: 0.5;
+  transform: scale(1.1);
+}
+.card p{
+  
+  padding: 10px;
+}
+
+.card_img{
+  background-color: greenyellow;
+  height: 150px;
+  margin-bottom:15px;
+  background-size: cover;
+  border-radius: 15px 15px 0 0;
+  
+}
+
+.card_1{
+  background-image: url("download.webp");
+}
+.card_2{
+  background-image: url("OIP.webp");
+}
+.card_3{
+  background-image: url("Basho-Valley-District-Skardu-1024x1024.png");
+}
+.feature{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-content: center;
+    justify-content: space-around;
+}
+.gallery{
+
+    padding:1rem; 
+    max-width:auto; 
+    margin:0 auto;
+    
+}
+.grid
+{
+    background-color: white;
+    display:grid; 
+    grid-template-columns:repeat(2,2fr); 
+    gap:1rem
+}
+.grid img{width:100%; 
+    height:100%;
+     display:grid;
+     border-radius:8px}
+.grid figcaption{font-size:1rem; 
+    color:var(--muted); margin-top:0.25rem}
+#gallery{
+    padding: 1rem;
+    height: auto;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap:wrap;
+    justify-content: space-between;
+}
+
+.contact{
+    padding:1rem; 
+    max-width:700px;
+     margin:0 auto
+    }
+    
+.contact-form{display:grid; gap:0.5rem}
+.contact-form label{
+    font-size:0.9rem
+}
+.contact-form input,.contact-form select,.contact-form textarea{
+    padding:0.6rem; 
+    border-radius:8px; 
+    border:1px solid rgba(0,0,0,0.08)
+}
+.btn{
+    display:inline-block; 
+    padding:0.6rem 1rem;
+     border-radius:8px; 
+     background-color: rgb(78, 75, 236); 
+     color:white; 
+     border:none; 
+     cursor:pointer}
+
+#footer {
+  text-align: center;
+  background-color: #E5E5E5;
+  color: black;
+  padding: 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-top: 2rem;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+#footer a {
+  color: #161616;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 5px;
+  transition: color 0.3s ease;
+}
+
+#footer a:hover {
+  color: #00b4db;
+}
+
+ .img-container {
+      display: flex; 
+      gap: 10px; 
+      flex-wrap:wrap; 
+    }
+    .img-container img {
+      width: 200px; 
+      height: auto; 
+      border: 2px solid #ccc; 
+      border-radius: 5px;
+    }
+    #contact_form {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+    body{
+        background-color: rgb(235, 235, 235);
+    }
+@media (min-width: 768px) and (max-width: 1024px) {
+  body {
+    font-size: 16px;
+    background-color: #e0e0e0;
+  }
+}
+
+/* Mobile devices (up to 767px) */
+@media (max-width: 767px) {
+  body {
+    font-size: 14px;
+    background-color: #d0d0d0;
+  }
+}
